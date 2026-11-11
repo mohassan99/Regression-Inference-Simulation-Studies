@@ -5,7 +5,7 @@ significance of regression, RMSE-based model selection, and statistical power. E
 generates data from a known true model thousands of times, fits regression models to the
 simulated data, and compares empirical results against theory.
 
-Full report (code, results, and discussion): **[Simulation Project.pdf](Simulation%20Project.pdf)**
+Full report (code, results, and discussion): **[Regression-Inference-Simulation-Studies.pdf](Regression-Inference-Simulation-Studies.pdf)**
 
 ## Study 1 — Significance of Regression (Hypothesis Testing)
 
